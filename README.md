@@ -2,6 +2,9 @@
 
 Online free games with minimal setup required and multiplayer.
 
+- Aggregator
+  - https://listdle.com/
+
 - Wikipedia
   - https://wikispeedruns.com/
   - https://redactle-unlimited.com/
