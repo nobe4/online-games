@@ -24,3 +24,4 @@ Online free games with minimal setup required and multiplayer.
   - https://www.foodguessr.com/
   - https://quiztopia.co.uk/
   - https://bloxd.io/
+  - https://dailyorbs.com/
