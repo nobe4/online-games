@@ -5,6 +5,7 @@ Online free games with minimal setup required and multiplayer.
 - Aggregator
   - https://listdle.com/
   - https://dailylist.games/
+  - https://bucketle.com/
 
 - Wikipedia
   - https://wikispeedruns.com/
